@@ -1,0 +1,16 @@
+# Render Blueprint — GeM Bid Compliance Verification Platform (SIH26100)
+# Deploy: Render dashboard → New → Blueprint → point at this repo.
+services:
+  - type: web
+    name: gem-bidverify
+    runtime: python
+    rootDir: backend/ai
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      # Set this in the Render dashboard (Secret Files or Environment tab).
+      # The app boots without it but AI extraction/verification won't work.
+      - key: GEMINI_API_KEY
+        sync: false

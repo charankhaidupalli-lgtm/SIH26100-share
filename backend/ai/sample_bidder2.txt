@@ -1,0 +1,103 @@
+BIDDER SUBMISSION DOCUMENT
+==========================
+
+Company Name: Quality Papers Pvt. Ltd.
+GSTIN: 29AABCP7890H1ZK
+PAN: AABCP7890H
+GeM Seller ID: GEM-2024-56789
+Contact Person: Priya Mehta
+Email: priya@qualitypapers.in
+Phone: +91 98765 43210
+Address: 45 Industrial Area, Phase-II, Bengaluru, Karnataka - 560100
+
+1. COMPANY PROFILE
+------------------
+Quality Papers Pvt. Ltd. is a paper manufacturing and distribution
+company established in 2015. We specialize in office stationery
+products including copier paper, notebooks, and specialty papers.
+
+Annual Turnover:
+- FY 2023-24: Rs. 38,00,000
+- FY 2022-23: Rs. 32,00,000
+- FY 2021-22: Rs. 28,00,000
+
+Net Worth: Rs. 52,00,000
+
+2. GST REGISTRATION
+-------------------
+GSTIN: 29AABCP7890H1ZK
+State: Karnataka
+Registration Date: 01-Apr-2015
+Status: Active
+
+3. PRODUCT SPECIFICATIONS
+-------------------------
+Product: A4 Copier Paper (80 GSM)
+Brand: QualityPlus
+Size: 210mm x 297mm (A4 Standard)
+Color: White
+Brightness: 90 ISO
+Sheets per Ream: 500
+Shelf Life: 2 years from date of manufacture
+Packaging: Shrink-wrapped reams in corrugated cartons
+
+Note: Product has 2-year shelf life from manufacturing date.
+
+4. EXPERIENCE CERTIFICATES
+--------------------------
+Certificate 1: Supply of A4 Paper to Karnataka State Government
+- Period: March 2023 to September 2023
+- Value: Rs. 22,00,000
+- Certificate of Completion attached
+
+Certificate 2: Bulk Paper Supply to IT Company, Bengaluru
+- Period: January 2024 to June 2024
+- Value: Rs. 15,00,000
+- Certificate of Completion attached
+
+Total: 2 certificates (one state government, one private sector)
+
+5. EMD PAYMENT
+--------------
+Amount: Rs. 90,000
+Mode: Demand Draft
+DD Number: 456789
+Bank: State Bank of India
+DD Date: 25-Aug-2026
+Status: Attached
+
+6. ISO CERTIFICATION
+--------------------
+Certificate: ISO 9001:2015
+Certificate Number: QMS-2024-5678
+Issue Date: 01-Jan-2024
+Expiry Date: 31-Dec-2026
+Certifying Body: Bureau of Indian Standards (BIS)
+
+7. DELIVERY COMMITMENT
+----------------------
+Delivery Period: 15 working days from order
+Delivery Locations: Oil India Limited offices across Assam
+Transport Mode: Road transport via registered logistics partner
+Insurance: Transit insurance covered
+
+8. DOCUMENTS ATTACHED
+---------------------
+1. GST Registration Certificate
+2. Pan Card
+3. Experience Certificate 1 (Karnataka Govt)
+4. Experience Certificate 2 (IT Company)
+5. ISO 9001:2015 Certificate
+6. Demand Draft for EMD
+7. Company Registration Certificate
+8. Product Catalogue
+
+9. COMPLIANCE DECLARATION
+-------------------------
+We hereby declare that all information provided is true and accurate
+to the best of our knowledge. We agree to the terms and conditions
+of the tender.
+
+Authorized Signatory: Priya Mehta
+Designation: Director
+Date: 28-Aug-2026
